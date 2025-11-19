@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Street View Time Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="street-view-container">
+        <div id="viewport">
+            <img id="current-view-image" src="images/forum_entrance.jpg" alt="Historical Street View">
+            
+            <div id="hotspots-container">
+                <button class="hotspot north" data-target="forum_center">Walk North: Towards the Rostra</button>
+                <button class="hotspot west" data-target="temple_saturn">Turn West: Temple of Saturn</button>
+            </div>
+        </div>
+
+        <div id="info-panel">
+            <h2>Current Location:</h2>
+            <p id="location-name">Roman Forum Entrance, 100 AD</p>
+            <p id="location-description">You stand at the edge of the bustling Roman Forum. The air is thick with the sounds of commerce and politics.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
